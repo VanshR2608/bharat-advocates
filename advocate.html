@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advocate | Advocate Jagdeep Jotwal</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- AOS for animations -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Inter font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root{
+      --gold:#b3904a;
+      --gold-600:#a67d35;
+      --muted:#6b7280;
+    }
+    body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; background:linear-gradient(180deg,#f8fafc 0%, #ffffff 100%);} 
+    .brand-bg{background:linear-gradient(90deg,rgba(183,147,74,0.06), rgba(59,130,246,0.02));}
+    .gold{background:var(--gold);}
+    .gold-text{color:var(--gold);} 
+    .glass{backdrop-filter: blur(6px); background: rgba(255,255,255,0.6);} 
+    /* Floating CTA Buttons */
+    .floating-cts{position:fixed;right:20px;bottom:30px;display:flex;flex-direction:column;gap:12px;z-index:60}
+    .cta-btn{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:999px;box-shadow:0 8px 30px rgba(15,23,42,0.12);font-weight:600}
+    .cta-gold{background:var(--gold);color:#fff}
+    .cta-green{background:#10b981;color:#fff}
+    .cta-blue{background:#2563eb;color:#fff}
+    /* testimonial quote */
+    .quote::before{content:'\201C';font-size:36px;color:var(--gold);}
+  </style>
+</head>
+<body class="antialiased text-gray-800">
+
+  <!-- Navigation -->
+  <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-sm border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#home" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-md flex items-center justify-center bg-gradient-to-br from-blue-400 to-indigo-500 text-white shadow">
+            <i class="fas fa-gavel"></i>
+          </div>
+          <div>
+            <div class="text-lg font-bold">Advocate Jagdeep Jotwal</div>
+            <div class="text-xs text-gray-500">Gurgaon District Court</div>
+          </div>
+        </a>
+        <div class="flex items-center gap-3">
+          <button id="bookBtnNavbar" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full gold-text border border-yellow-700 hover:bg-yellow-50"> <i class="fas fa-calendar-check"></i> Book Consultation</button>
+          <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-600 text-white hover:bg-blue-700"><i class="fas fa-phone"></i> Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-6xl mx-auto p-6 lg:p-12">
+
+    <!-- Hero -->
+    <header id="home" class="bg-white rounded-2xl shadow-lg overflow-hidden brand-bg p-8 grid grid-cols-1 md:grid-cols-2 gap-6 items-center mb-8">
+      <div data-aos="fade-right" data-aos-duration="800">
+        <div class="w-40 h-40 rounded-full border-4 border-white shadow-lg mx-auto md:mx-0 overflow-hidden">
+		  <img src="https://prodigits.co.uk/thumbs/wallpapers/p2ls/logo-brands/45/b3657c6912362761.jpg"
+			   alt="Advocate"
+			   class="w-full h-full object-cover scale-150 transform origin-center">
+		</div>
+      </div>
+      <div data-aos="fade-left" data-aos-duration="800">
+        <h1 class="text-4xl font-extrabold mb-2">Advocate Jagdeep Jotwal</h1>
+        <p class="text-lg text-gray-600 mb-4 max-w-xl">Trusted legal counsel for family, property and corporate affairs. Over 15 years of experience delivering clear, practical, and ethical legal advice.</p>
+        <div class="flex flex-wrap gap-3">
+          <button id="bookNowHero" class="px-5 py-3 rounded-lg cta-gold cta-btn"><i class="fas fa-calendar-alt"></i> Book Consultation</button>
+          <button id="freeQHero" class="px-5 py-3 rounded-lg bg-white border border-gray-200 cta-btn" onclick="document.getElementById('query').focus();">Ask a Quick Question</button>
+        </div>
+        <div class="mt-5 text-sm text-gray-500">Member: Bar Council of India • Practicing at Gurgaon District Court</div>
+      </div>
+    </header>
+
+    <!-- Specializations -->
+    <section id="specializations" class="mb-10">
+      <h2 class="text-2xl font-semibold mb-4">Core Areas of Practice</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-5 bg-white rounded-xl shadow hover:shadow-lg transition" data-aos="zoom-in">
+          <i class="fas fa-briefcase text-2xl gold-text mb-2"></i>
+          <h3 class="font-semibold">Corporate & Commercial Law</h3>
+          <p class="text-sm text-gray-600 mt-1">We help businesses close deals, draft contracts, and stay compliant.</p>
+        </div>
+        <div class="p-5 bg-white rounded-xl shadow hover:shadow-lg transition" data-aos="zoom-in" data-aos-delay="80">
+          <i class="fas fa-landmark text-2xl gold-text mb-2"></i>
+          <h3 class="font-semibold">Real Estate & Property Law</h3>
+          <p class="text-sm text-gray-600 mt-1">Title disputes, sale agreements, litigation support and property recovery.</p>
+        </div>
+        <div class="p-5 bg-white rounded-xl shadow hover:shadow-lg transition" data-aos="zoom-in" data-aos-delay="160">
+          <i class="fas fa-users text-2xl gold-text mb-2"></i>
+          <h3 class="font-semibold">Family & Matrimonial Law</h3>
+          <p class="text-sm text-gray-600 mt-1">Divorce, maintenance, custody and amicable settlements where possible.</p>
+        </div>
+        <div class="p-5 bg-white rounded-xl shadow hover:shadow-lg transition" data-aos="zoom-in" data-aos-delay="240">
+          <i class="fas fa-balance-scale text-2xl gold-text mb-2"></i>
+          <h3 class="font-semibold">Constitutional & Writs</h3>
+          <p class="text-sm text-gray-600 mt-1">Representation on matters concerning fundamental rights and writs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials & CTA strip -->
+    <section class="mb-10 bg-gradient-to-r from-white to-yellow-50 rounded-xl p-6 shadow-inner" data-aos="fade-up">
+      <div class="flex flex-col lg:flex-row gap-6 items-center">
+        <div class="flex-1">
+          <h3 class="text-xl font-semibold">What Clients Say</h3>
+          <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-white p-4 rounded-lg shadow">
+              <div class="text-sm text-gray-600 quote">Advocate Jotwal guided us step by step and delivered a favorable outcome. Highly recommended.</div>
+              <div class="mt-3 text-xs text-gray-500 font-semibold">— Ravi Mehta</div>
+            </div>
+            <div class="bg-white p-4 rounded-lg shadow">
+              <div class="text-sm text-gray-600 quote">Professional, prompt, and compassionate during our family matter. Thank you.</div>
+              <div class="mt-3 text-xs text-gray-500 font-semibold">— Sunita Kapoor</div>
+            </div>
+          </div>
+        </div>
+        <div class="w-full lg:w-64 p-4 text-center bg-white rounded-lg shadow">
+          <div class="text-sm text-gray-500">Need urgent legal advice?</div>
+          <button class="mt-4 px-4 py-2 rounded-full cta-gold cta-btn w-full" onclick="openTel(); return false;">
+		  <i class="fas fa-phone"></i> Call Now
+		</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- AMA / Ask Me Anything -->
+    <section id="ama" class="bg-white p-6 rounded-xl shadow mb-10" data-aos="fade-up">
+      <div class="flex items-start justify-between mb-4">
+        <h2 class="text-2xl font-semibold flex items-center gap-3"><i class="fas fa-question-circle text-yellow-600"></i> Ask Me Anything (Secure)</h2>
+        <div class="text-sm text-gray-500">Your query is private and reviewed by Advocate Jotwal's team.</div>
+      </div>
+
+      <p class="text-sm text-gray-600 mb-4">Choose a sample prompt to autofill the form or type your own legal question.</p>
+      <div class="flex flex-wrap gap-2 mb-4">
+        <button class="px-3 py-1 rounded-md border text-sm" onclick="fillPrompt('Property dispute advice\nI own a flat and...')">Property dispute advice</button>
+        <button class="px-3 py-1 rounded-md border text-sm" onclick="fillPrompt('Divorce / custody consultation\nNeed guidance on...')">Divorce consultation</button>
+        <button class="px-3 py-1 rounded-md border text-sm" onclick="fillPrompt('Contract review for business\nPlease review...')">Contract review</button>
+      </div>
+
+      <form id="queryForm" class="space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+		  <input type="text" id="name" name="name" required placeholder="Your full name" class="w-full p-3 border border-gray-200 rounded-lg">
+		  <input type="email" id="email" name="email" placeholder="Email address (optional)" class="w-full p-3 border border-gray-200 rounded-lg">
+		</div>
+		<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+		  <input type="tel" id="phone" name="phone" placeholder="Phone (optional)" class="w-full p-3 border border-gray-200 rounded-lg">
+          <select id="urgency" class="p-3 border border-gray-200 rounded-lg">
+            <option value="normal">Normal</option>
+            <option value="urgent">Urgent</option>
+            <option value="followup">Follow-up</option>
+          </select>
+        </div>
+        <div>
+          <label class="text-sm font-medium text-gray-700">Your Legal Query</label>
+          <textarea id="query" name="query" rows="6" required placeholder="Describe your legal question..." class="w-full p-3 border border-gray-200 rounded-lg"></textarea>
+        </div>
+
+        <div id="messageBox" class="hidden p-3 rounded-lg text-sm text-center font-medium"></div>
+        <button id="submitBtn" type="submit" class="w-full py-3 rounded-lg bg-blue-600 text-white font-semibold"><i class="fas fa-paper-plane mr-2"></i> Submit Your Query</button>
+      </form>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="faq" class="mb-12" data-aos="fade-up">
+      <h2 class="text-2xl font-semibold mb-4">Frequently Asked Questions</h2>
+      <div class="space-y-3">
+        <details class="bg-white rounded-lg p-4 shadow">
+          <summary class="font-semibold cursor-pointer">What is the consultation fee?</summary>
+          <p class="mt-2 text-sm text-gray-600">Initial consultation rates vary depending on case complexity. Please book a consultation to get a precise quote.</p>
+        </details>
+        <details class="bg-white rounded-lg p-4 shadow">
+          <summary class="font-semibold cursor-pointer">How will my query be handled?</summary>
+          <p class="mt-2 text-sm text-gray-600">Your query is private. The advocate or a senior member of the team will review and respond via email or phone.</p>
+        </details>
+        <details class="bg-white rounded-lg p-4 shadow">
+          <summary class="font-semibold cursor-pointer">Do you handle urgent matters?</summary>
+          <p class="mt-2 text-sm text-gray-600">Yes — select “Urgent” in the form and we’ll prioritize your case for immediate attention.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <section id="contact" class="bg-white p-6 rounded-xl shadow text-sm" data-aos="fade-up">
+	  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+		<div>
+		  <h3 class="font-semibold text-lg">Contact</h3>
+		  <p class="mt-2 text-gray-600">Advocate Jagdeep Jotwal • Gurgaon District Court</p>
+		  <p class="mt-2 text-gray-600">Phone: <a href="#" id="phoneLink" class="text-blue-600 underline">+91-7013162767</a></p>
+		  <p class="mt-1 text-gray-600">WhatsApp: <a href="#" id="waLink" class="text-blue-600 underline">Chat on WhatsApp</a></p>
+		  <p class="mt-1 text-gray-600">Email: <a href="mailto:jnllegalcompany@gmail.com" class="text-blue-600 underline">jnllegalcompany@gmail.com</a></p>
+		</div>
+		<div>
+		  <h3 class="font-semibold">Office Hours</h3>
+		  <p class="mt-2 text-gray-600">Mon - Fri: 10:00 AM – 6:00 PM</p>
+		</div>
+	  </div>
+	</section>
+
+
+  </main>
+
+  <footer class="text-center text-sm text-gray-500 py-6">&copy; 2025 Advocate Jagdeep Jotwal. All rights reserved. • <a href="#" class="underline">Privacy Policy</a></footer>
+
+  <!-- Floating CTA Buttons -->
+  <div class="floating-cts">
+    <a href="#contact" class="cta-btn cta-blue" title="Call" onclick="openTel()"><i class="fas fa-phone"></i> Call Now</a>
+    <a href="#" class="cta-btn cta-green" title="WhatsApp" onclick="openWhatsApp()"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    <button class="cta-btn cta-gold" id="bookFloating" title="Book Consultation"><i class="fas fa-calendar-day"></i> Book Consultation</button>
+  </div>
+
+  <!-- Booking Modal -->
+  <div id="bookingModal" class="fixed inset-0 flex items-center justify-center bg-black/40 hidden z-50">
+    <div class="bg-white rounded-xl p-6 w-full max-w-md shadow-lg">
+      <div class="flex justify-between items-center mb-4">
+        <h3 class="font-semibold">Book Consultation</h3>
+        <button onclick="closeBooking()" class="text-gray-500 hover:text-gray-800"><i class="fas fa-times"></i></button>
+      </div>
+      <p class="text-sm text-gray-600 mb-4">Choose a preferred date/time and we will confirm.</p>
+      <form id="bookingForm" class="space-y-3">
+        <input type="text" id="bkName" placeholder="Your full name" class="w-full p-3 border rounded-lg">
+		<input type="email" id="bkEmail" placeholder="Email (optional)" class="w-full p-3 border rounded-lg">
+		<input type="datetime-local" id="bkDate" class="w-full p-3 border rounded-lg">
+        <div class="flex gap-2">
+          <button type="button" class="px-4 py-2 rounded-md cta-gold cta-btn" onclick="submitBooking()">Request Booking</button>
+          <button type="button" class="px-4 py-2 rounded-md border" onclick="closeBooking()">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Firebase & Form Logic (preserved & enhanced) -->
+  <script>
+    // Keep the same global placeholders from your original file
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+    const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+    const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+    let db; let auth; let isAuthReady = false;
+  </script>
+  
+  <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+  import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+  import { getFirestore, collection, addDoc, serverTimestamp, setLogLevel } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+  setLogLevel('Debug');
+
+  if (firebaseConfig) {
+    const app = initializeApp(firebaseConfig);
+    db = getFirestore(app);
+    auth = getAuth(app);
+
+    async function authenticate() {
+      try {
+        if (initialAuthToken) await signInWithCustomToken(auth, initialAuthToken);
+        else await signInAnonymously(auth);
+        console.log("Firebase Auth successful");
+      } catch (e) {
+        console.error("Firebase Auth failed:", e);
+      }
+    }
+
+    onAuthStateChanged(auth, (user) => {
+      console.log("Firebase Auth state changed:", user ? "Ready" : "Not Ready");
+      if (user) {
+        window.userId = user.uid;
+        isAuthReady = true;
+      } else {
+        window.userId = "anon-" + Math.random().toString(36).slice(2, 9);
+        isAuthReady = true;
+      }
+    });
+    authenticate();
+  } else {
+    console.warn("Firebase config missing — form will not submit to Firestore in this demo.");
+  }
+
+  // AOS init
+  AOS.init({ once: true, duration: 700 });
+
+  // Helper: Prefill prompt
+  window.fillPrompt = function (text) {
+    document.getElementById("query").value = text;
+    document.getElementById("query").focus();
+  };
+
+  // === MAIN FORM (Submit Your Query) ===
+  const queryForm = document.getElementById("queryForm");
+  const messageBox = document.getElementById("messageBox");
+  const submitBtn = document.getElementById("submitBtn");
+
+  queryForm.addEventListener("submit", async function (e) {
+	  e.preventDefault();
+
+	  const name = document.getElementById("name").value.trim();
+	  const email = document.getElementById("email").value.trim();
+	  const phone = document.getElementById("phone").value.trim();
+	  const queryText = document.getElementById("query").value.trim();
+
+	  const emailRegex = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
+	  const phoneRegex = /^[6-9][0-9]{9}$/; // 10 digits starting with 6–9
+
+	  // ✅ Validation
+	  if (name.length < 3) {
+		alert("Please enter your full name (at least 3 characters).");
+		return;
+	  }
+	  if (email && !emailRegex.test(email)) {
+		alert("Please enter a valid email address (example@domain.com).");
+		return;
+	  }
+	  if (phone && !phoneRegex.test(phone)) {
+		alert("Please enter a valid 10-digit mobile number starting with 6, 7, 8, or 9.");
+		return;
+	  }
+	  if (queryText.length < 10) {
+		alert("Please describe your query in at least 10 characters.");
+		return;
+	  }
+
+	  // === Unified messaging logic (opens instantly)
+	  const plainMsg = `New Legal Query:\nName: ${name}\nEmail: ${email || "Not provided"}\nPhone: ${phone || "Not provided"}\nQuery: ${queryText}`;
+	  const encodedMsg = encodeURIComponent(plainMsg);
+	  const waUrl = `https://wa.me/917013162767?text=${encodedMsg}`;
+	  const win = window.open(waUrl, "_blank");
+
+	  setTimeout(() => {
+		if (!win || win.closed || typeof win.closed === "undefined") {
+		  if (/Mobi|Android|iPhone/i.test(navigator.userAgent)) {
+			alert("Opening SMS since WhatsApp is not available...");
+			const smsUrl = `sms:7013162767?body=${encodedMsg}`;
+			window.location.href = smsUrl;
+		  } else {
+			alert("Opening Mail since WhatsApp is not available...");
+			const mailUrl = `mailto:jnllegalcompany@gmail.com?subject=New Legal Query&body=${encodedMsg}`;
+			window.location.href = mailUrl;
+		  }
+		}
+	  }, 1500);
+
+	  // === Save to Firestore if available
+	  try {
+		if (firebaseConfig && db) {
+		  const col = collection(db, `/artifacts/${appId}/public/data/client_queries`);
+		  await addDoc(col, {
+			clientName: name,
+			email,
+			phone,
+			urgency: document.getElementById("urgency").value,
+			queryText,
+			status: "New",
+			timestamp: serverTimestamp ? serverTimestamp() : new Date(),
+		  });
+		  showMessage("Query submitted successfully!", "bg-green-50 text-green-700");
+		}
+	  } catch (err) {
+		console.error(err);
+		showMessage("Error: " + err.message, "bg-red-50 text-red-700");
+	  } finally {
+		queryForm.reset();
+	  }
+	});
+
+
+
+  // === PHONE INPUT RESTRICTION ===
+  document.getElementById("phone").addEventListener("input", function () {
+    this.value = this.value.replace(/\D/g, "").slice(0, 10);
+  });
+
+  function showMessage(text, cls) {
+    messageBox.textContent = text;
+    messageBox.className = cls + " p-3 mb-4 rounded-lg text-sm text-center font-medium";
+    messageBox.classList.remove("hidden");
+  }
+
+  // === Floating CTA actions ===
+  window.openTel = function () {
+    window.location.href = "tel:+917013162767";
+  };
+  window.openWhatsApp = function () {
+    const phone = "917013162767";
+    const text = encodeURIComponent("Hello, I want to consult with Advocate Jagdeep Jotwal.");
+    const url = `https://wa.me/${phone}?text=${text}`;
+    window.location.href = url;
+  };
+
+
+
+  // === Booking modal logic ===
+  const bookingModal = document.getElementById("bookingModal");
+  document.getElementById("bookNowHero").addEventListener("click", () => bookingModal.classList.remove("hidden"));
+  document.getElementById("bookFloating").addEventListener("click", () => bookingModal.classList.remove("hidden"));
+  document.getElementById("bookBtnNavbar").addEventListener("click", () => bookingModal.classList.remove("hidden"));
+  window.closeBooking = () => bookingModal.classList.add("hidden");
+
+  // === BOOK CONSULTATION (WhatsApp + SMS + Email fallback) ===
+  window.submitBooking = () => {
+    const name = document.getElementById("bkName").value.trim();
+    const email = document.getElementById("bkEmail").value.trim();
+    const date = document.getElementById("bkDate").value;
+
+    const emailRegex = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
+    if (name.length < 3) {
+	  alert("Please enter your full name (at least 3 characters).");
+	  return;
+	}
+	if (email && !emailRegex.test(email)) {
+	  alert("Please enter a valid email address (example@domain.com).");
+	  return;
+	}
+	if (!date) {
+	  alert("Please choose a preferred date/time for consultation.");
+	  return;
+	}
+	
+    const plainMsg = `Consultation Request:\nName: ${name}\nEmail: ${email || "Not provided"}\nPreferred Date/Time: ${date}`;
+    const encodedMsg = encodeURIComponent(plainMsg);
+
+    const waUrl = `https://wa.me/917013162767?text=${encodedMsg}`;
+    const win = window.open(waUrl, "_blank");
+
+    setTimeout(() => {
+      if (!win || win.closed || typeof win.closed === "undefined") {
+        if (/Mobi|Android|iPhone/i.test(navigator.userAgent)) {
+          alert("Opening SMS since WhatsApp is not available...");
+          const smsUrl = `sms:7013162767?body=${encodedMsg}`;
+          window.location.href = smsUrl;
+        } else {
+          alert("Opening Mail since WhatsApp is not available...");
+          const mailUrl = `mailto:jnllegalcompany@gmail.com?subject=Consultation Request&body=${encodedMsg}`;
+          window.location.href = mailUrl;
+        }
+      }
+    }, 1500);
+
+    bookingModal.classList.add("hidden");
+  };
+
+  // === Contact links ===
+  document.getElementById("phoneLink").addEventListener("click", (e) => {
+    e.preventDefault();
+    openTel();
+  });
+  document.getElementById("waLink").addEventListener("click", (e) => {
+    e.preventDefault();
+    openWhatsApp();
+  });
+</script>
+
+  
+</body>
+</html>
